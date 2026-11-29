@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1920-build-array-from-permutation](https://github.com/Programmer-Prince-Data/100-days-Leetcode-Challenge/tree/master/1920-build-array-from-permutation) |
 | [1848-minimum-distance-to-the-target-element](https://github.com/Programmer-Prince-Data/100-days-Leetcode-Challenge/tree/master/1848-minimum-distance-to-the-target-element) |
 | [2190-most-frequent-number-following-key-in-an-array](https://github.com/Programmer-Prince-Data/100-days-Leetcode-Challenge/tree/master/2190-most-frequent-number-following-key-in-an-array) |
+| [0200-number-of-islands](https://github.com/Programmer-Prince-Data/100-days-Leetcode-Challenge/tree/master/0200-number-of-islands) |
 ## Hash Table
 |  |
 | ------- |
@@ -164,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Programmer-Prince-Data/100-days-Leetcode-Challenge/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [0064-minimum-path-sum](https://github.com/Programmer-Prince-Data/100-days-Leetcode-Challenge/tree/master/0064-minimum-path-sum) |
 | [1672-richest-customer-wealth](https://github.com/Programmer-Prince-Data/100-days-Leetcode-Challenge/tree/master/1672-richest-customer-wealth) |
+| [0200-number-of-islands](https://github.com/Programmer-Prince-Data/100-days-Leetcode-Challenge/tree/master/0200-number-of-islands) |
 ## Combinatorics
 |  |
 | ------- |
@@ -285,16 +287,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1971-find-if-path-exists-in-graph](https://github.com/Programmer-Prince-Data/100-days-Leetcode-Challenge/tree/master/1971-find-if-path-exists-in-graph) |
 | [0547-number-of-provinces](https://github.com/Programmer-Prince-Data/100-days-Leetcode-Challenge/tree/master/0547-number-of-provinces) |
+| [0200-number-of-islands](https://github.com/Programmer-Prince-Data/100-days-Leetcode-Challenge/tree/master/0200-number-of-islands) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [1971-find-if-path-exists-in-graph](https://github.com/Programmer-Prince-Data/100-days-Leetcode-Challenge/tree/master/1971-find-if-path-exists-in-graph) |
 | [0547-number-of-provinces](https://github.com/Programmer-Prince-Data/100-days-Leetcode-Challenge/tree/master/0547-number-of-provinces) |
+| [0200-number-of-islands](https://github.com/Programmer-Prince-Data/100-days-Leetcode-Challenge/tree/master/0200-number-of-islands) |
 ## Union-Find
 |  |
 | ------- |
 | [1971-find-if-path-exists-in-graph](https://github.com/Programmer-Prince-Data/100-days-Leetcode-Challenge/tree/master/1971-find-if-path-exists-in-graph) |
 | [0547-number-of-provinces](https://github.com/Programmer-Prince-Data/100-days-Leetcode-Challenge/tree/master/0547-number-of-provinces) |
+| [0200-number-of-islands](https://github.com/Programmer-Prince-Data/100-days-Leetcode-Challenge/tree/master/0200-number-of-islands) |
 ## Graph Theory
 |  |
 | ------- |
