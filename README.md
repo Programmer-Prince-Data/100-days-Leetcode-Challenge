@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2190-most-frequent-number-following-key-in-an-array](https://github.com/Programmer-Prince-Data/100-days-Leetcode-Challenge/tree/master/2190-most-frequent-number-following-key-in-an-array) |
 | [0200-number-of-islands](https://github.com/Programmer-Prince-Data/100-days-Leetcode-Challenge/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/Programmer-Prince-Data/100-days-Leetcode-Challenge/tree/master/0733-flood-fill) |
+| [1020-number-of-enclaves](https://github.com/Programmer-Prince-Data/100-days-Leetcode-Challenge/tree/master/1020-number-of-enclaves) |
 ## Hash Table
 |  |
 | ------- |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1672-richest-customer-wealth](https://github.com/Programmer-Prince-Data/100-days-Leetcode-Challenge/tree/master/1672-richest-customer-wealth) |
 | [0200-number-of-islands](https://github.com/Programmer-Prince-Data/100-days-Leetcode-Challenge/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/Programmer-Prince-Data/100-days-Leetcode-Challenge/tree/master/0733-flood-fill) |
+| [1020-number-of-enclaves](https://github.com/Programmer-Prince-Data/100-days-Leetcode-Challenge/tree/master/1020-number-of-enclaves) |
 ## Combinatorics
 |  |
 | ------- |
@@ -291,6 +293,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/Programmer-Prince-Data/100-days-Leetcode-Challenge/tree/master/0547-number-of-provinces) |
 | [0200-number-of-islands](https://github.com/Programmer-Prince-Data/100-days-Leetcode-Challenge/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/Programmer-Prince-Data/100-days-Leetcode-Challenge/tree/master/0733-flood-fill) |
+| [1020-number-of-enclaves](https://github.com/Programmer-Prince-Data/100-days-Leetcode-Challenge/tree/master/1020-number-of-enclaves) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -298,12 +301,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/Programmer-Prince-Data/100-days-Leetcode-Challenge/tree/master/0547-number-of-provinces) |
 | [0200-number-of-islands](https://github.com/Programmer-Prince-Data/100-days-Leetcode-Challenge/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/Programmer-Prince-Data/100-days-Leetcode-Challenge/tree/master/0733-flood-fill) |
+| [1020-number-of-enclaves](https://github.com/Programmer-Prince-Data/100-days-Leetcode-Challenge/tree/master/1020-number-of-enclaves) |
 ## Union-Find
 |  |
 | ------- |
 | [1971-find-if-path-exists-in-graph](https://github.com/Programmer-Prince-Data/100-days-Leetcode-Challenge/tree/master/1971-find-if-path-exists-in-graph) |
 | [0547-number-of-provinces](https://github.com/Programmer-Prince-Data/100-days-Leetcode-Challenge/tree/master/0547-number-of-provinces) |
 | [0200-number-of-islands](https://github.com/Programmer-Prince-Data/100-days-Leetcode-Challenge/tree/master/0200-number-of-islands) |
+| [1020-number-of-enclaves](https://github.com/Programmer-Prince-Data/100-days-Leetcode-Challenge/tree/master/1020-number-of-enclaves) |
 ## Graph Theory
 |  |
 | ------- |
