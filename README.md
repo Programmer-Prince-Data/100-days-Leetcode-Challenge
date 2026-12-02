@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Programmer-Prince-Data/100-days-Leetcode-Challenge/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/Programmer-Prince-Data/100-days-Leetcode-Challenge/tree/master/0733-flood-fill) |
 | [1020-number-of-enclaves](https://github.com/Programmer-Prince-Data/100-days-Leetcode-Challenge/tree/master/1020-number-of-enclaves) |
+| [0994-rotting-oranges](https://github.com/Programmer-Prince-Data/100-days-Leetcode-Challenge/tree/master/0994-rotting-oranges) |
 ## Hash Table
 |  |
 | ------- |
@@ -170,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Programmer-Prince-Data/100-days-Leetcode-Challenge/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/Programmer-Prince-Data/100-days-Leetcode-Challenge/tree/master/0733-flood-fill) |
 | [1020-number-of-enclaves](https://github.com/Programmer-Prince-Data/100-days-Leetcode-Challenge/tree/master/1020-number-of-enclaves) |
+| [0994-rotting-oranges](https://github.com/Programmer-Prince-Data/100-days-Leetcode-Challenge/tree/master/0994-rotting-oranges) |
 ## Combinatorics
 |  |
 | ------- |
@@ -302,6 +304,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Programmer-Prince-Data/100-days-Leetcode-Challenge/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/Programmer-Prince-Data/100-days-Leetcode-Challenge/tree/master/0733-flood-fill) |
 | [1020-number-of-enclaves](https://github.com/Programmer-Prince-Data/100-days-Leetcode-Challenge/tree/master/1020-number-of-enclaves) |
+| [0994-rotting-oranges](https://github.com/Programmer-Prince-Data/100-days-Leetcode-Challenge/tree/master/0994-rotting-oranges) |
 ## Union-Find
 |  |
 | ------- |
